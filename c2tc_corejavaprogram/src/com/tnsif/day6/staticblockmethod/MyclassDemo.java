@@ -1,0 +1,24 @@
+package com.tnsif.day6.staticblockmethod;
+
+public class MyclassDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Myclass o1 = new Myclass();
+		System.out.println(o1);
+
+		// static method with class name
+		Myclass.display();
+
+		Myclass o2 = new Myclass();
+		System.out.println(o2);
+		Myclass.display();
+		Myclass o3 = new Myclass();
+		System.out.println(o3);
+		Myclass.display();
+	}
+
+	
+
+}
+
